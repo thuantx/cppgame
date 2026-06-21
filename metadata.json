@@ -1,0 +1,6 @@
+{
+  "name": "C++ RPG Academy",
+  "description": "Học lập trình C++ từ cơ bản đến chuyên gia qua thế giới game nhập vai RPG dựa trên LearnCpp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

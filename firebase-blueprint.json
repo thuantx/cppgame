@@ -1,0 +1,13 @@
+{
+  "schema": {
+    "users": {
+      "documentId": "userId",
+      "fields": {
+        "uid": "string",
+        "email": "string",
+        "character": "object",
+        "updatedAt": "timestamp"
+      }
+    }
+  }
+}
